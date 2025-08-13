@@ -1,0 +1,904 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Sample Product 1",
+      "category": "Electronics",
+      "price": 4348.54,
+      "sale": 0.21,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 2,
+      "title": "Sample Product 2",
+      "category": "Fashion",
+      "price": 13717.72,
+      "sale": 0.03,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 3,
+      "title": "Sample Product 3",
+      "category": "Furnitures",
+      "price": 5461.86,
+      "sale": 0.49,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 4,
+      "title": "Sample Product 4",
+      "category": "Furnitures",
+      "price": 3037.14,
+      "sale": 0.14,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 5,
+      "title": "Sample Product 5",
+      "category": "Cars",
+      "price": 11761.3,
+      "sale": 0.05,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 6,
+      "title": "Sample Product 6",
+      "category": "Accessories",
+      "price": 1792.96,
+      "sale": 0.13,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 7,
+      "title": "Sample Product 7",
+      "category": "Books",
+      "price": 10671.18,
+      "sale": 0.26,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 8,
+      "title": "Sample Product 8",
+      "category": "Furnitures",
+      "price": 11630.01,
+      "sale": 0.4,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 9,
+      "title": "Sample Product 9",
+      "category": "Fashion",
+      "price": 6717.83,
+      "sale": 0.44,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 10,
+      "title": "Sample Product 10",
+      "category": "Fashion",
+      "price": 240.96,
+      "sale": 0.34,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 11,
+      "title": "Sample Product 11",
+      "category": "Fashion",
+      "price": 7008.05,
+      "sale": 0.06,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 12,
+      "title": "Sample Product 12",
+      "category": "Cars",
+      "price": 14568.69,
+      "sale": 0.49,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 13,
+      "title": "Sample Product 13",
+      "category": "Fashion",
+      "price": 5881.08,
+      "sale": 0.37,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 14,
+      "title": "Sample Product 14",
+      "category": "Fashion",
+      "price": 12282.9,
+      "sale": 0.24,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 15,
+      "title": "Sample Product 15",
+      "category": "Furnitures",
+      "price": 11238.32,
+      "sale": 0.13,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 16,
+      "title": "Sample Product 16",
+      "category": "Furnitures",
+      "price": 1774.84,
+      "sale": 0.04,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 17,
+      "title": "Sample Product 17",
+      "category": "Electronics",
+      "price": 1489.25,
+      "sale": 0.24,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 18,
+      "title": "Sample Product 18",
+      "category": "Books",
+      "price": 4493.4,
+      "sale": 0.11,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 19,
+      "title": "Sample Product 19",
+      "category": "Electronics",
+      "price": 14007.72,
+      "sale": 0.22,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 20,
+      "title": "Sample Product 20",
+      "category": "Furnitures",
+      "price": 10980.59,
+      "sale": 0.03,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 21,
+      "title": "Sample Product 21",
+      "category": "Electronics",
+      "price": 3963.88,
+      "sale": 0.47,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 22,
+      "title": "Sample Product 22",
+      "category": "Books",
+      "price": 3371.58,
+      "sale": 0.38,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 23,
+      "title": "Sample Product 23",
+      "category": "Books",
+      "price": 845.08,
+      "sale": 0.41,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 24,
+      "title": "Sample Product 24",
+      "category": "Furnitures",
+      "price": 13038.33,
+      "sale": 0.12,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 25,
+      "title": "Sample Product 25",
+      "category": "Fashion",
+      "price": 783.07,
+      "sale": 0.44,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 26,
+      "title": "Sample Product 26",
+      "category": "Books",
+      "price": 336.28,
+      "sale": 0.31,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 27,
+      "title": "Sample Product 27",
+      "category": "Books",
+      "price": 1533.18,
+      "sale": 0.44,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 28,
+      "title": "Sample Product 28",
+      "category": "Electronics",
+      "price": 7988.97,
+      "sale": 0.33,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 29,
+      "title": "Sample Product 29",
+      "category": "Cars",
+      "price": 7140.6,
+      "sale": 0.45,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 30,
+      "title": "Sample Product 30",
+      "category": "Fashion",
+      "price": 8080.06,
+      "sale": 0.23,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 31,
+      "title": "Sample Product 31",
+      "category": "Accessories",
+      "price": 6764.94,
+      "sale": 0.48,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 32,
+      "title": "Sample Product 32",
+      "category": "Furnitures",
+      "price": 10947.95,
+      "sale": 0.23,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 33,
+      "title": "Sample Product 33",
+      "category": "Electronics",
+      "price": 12791.8,
+      "sale": 0.2,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 34,
+      "title": "Sample Product 34",
+      "category": "Furnitures",
+      "price": 14866.91,
+      "sale": 0.35,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 35,
+      "title": "Sample Product 35",
+      "category": "Furnitures",
+      "price": 5667.0,
+      "sale": 0.34,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 36,
+      "title": "Sample Product 36",
+      "category": "Cars",
+      "price": 3699.01,
+      "sale": 0.32,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 37,
+      "title": "Sample Product 37",
+      "category": "Furnitures",
+      "price": 652.53,
+      "sale": 0.12,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 38,
+      "title": "Sample Product 38",
+      "category": "Furnitures",
+      "price": 1389.11,
+      "sale": 0.38,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 39,
+      "title": "Sample Product 39",
+      "category": "Books",
+      "price": 4453.66,
+      "sale": 0.21,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 40,
+      "title": "Sample Product 40",
+      "category": "Cars",
+      "price": 2954.94,
+      "sale": 0.45,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 41,
+      "title": "Sample Product 41",
+      "category": "Electronics",
+      "price": 7398.3,
+      "sale": 0.13,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 42,
+      "title": "Sample Product 42",
+      "category": "Cars",
+      "price": 7470.87,
+      "sale": 0.39,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 43,
+      "title": "Sample Product 43",
+      "category": "Furnitures",
+      "price": 3963.11,
+      "sale": 0.2,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 44,
+      "title": "Sample Product 44",
+      "category": "Fashion",
+      "price": 10408.02,
+      "sale": 0.07,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 45,
+      "title": "Sample Product 45",
+      "category": "Accessories",
+      "price": 5107.57,
+      "sale": 0.24,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 46,
+      "title": "Sample Product 46",
+      "category": "Cars",
+      "price": 14670.54,
+      "sale": 0.06,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 47,
+      "title": "Sample Product 47",
+      "category": "Cars",
+      "price": 12751.05,
+      "sale": 0.25,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 48,
+      "title": "Sample Product 48",
+      "category": "Cars",
+      "price": 7489.07,
+      "sale": 0.14,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 49,
+      "title": "Sample Product 49",
+      "category": "Accessories",
+      "price": 11461.0,
+      "sale": 0.4,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 50,
+      "title": "Sample Product 50",
+      "category": "Books",
+      "price": 6749.75,
+      "sale": 0.25,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 51,
+      "title": "Sample Product 51",
+      "category": "Fashion",
+      "price": 12940.51,
+      "sale": 0.03,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 52,
+      "title": "Sample Product 52",
+      "category": "Furnitures",
+      "price": 3027.85,
+      "sale": 0.2,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 53,
+      "title": "Sample Product 53",
+      "category": "Books",
+      "price": 5630.54,
+      "sale": 0.06,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 54,
+      "title": "Sample Product 54",
+      "category": "Electronics",
+      "price": 1604.52,
+      "sale": 0.15,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 55,
+      "title": "Sample Product 55",
+      "category": "Books",
+      "price": 7927.07,
+      "sale": 0.11,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 56,
+      "title": "Sample Product 56",
+      "category": "Books",
+      "price": 12571.04,
+      "sale": 0.07,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 57,
+      "title": "Sample Product 57",
+      "category": "Cars",
+      "price": 13653.96,
+      "sale": 0.02,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 58,
+      "title": "Sample Product 58",
+      "category": "Books",
+      "price": 4894.04,
+      "sale": 0.26,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 59,
+      "title": "Sample Product 59",
+      "category": "Furnitures",
+      "price": 10278.74,
+      "sale": 0.04,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 60,
+      "title": "Sample Product 60",
+      "category": "Books",
+      "price": 7278.7,
+      "sale": 0.06,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 61,
+      "title": "Sample Product 61",
+      "category": "Books",
+      "price": 7481.01,
+      "sale": 0.48,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 62,
+      "title": "Sample Product 62",
+      "category": "Fashion",
+      "price": 14220.7,
+      "sale": 0.18,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 63,
+      "title": "Sample Product 63",
+      "category": "Fashion",
+      "price": 7537.53,
+      "sale": 0.37,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 64,
+      "title": "Sample Product 64",
+      "category": "Furnitures",
+      "price": 3718.74,
+      "sale": 0.18,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 65,
+      "title": "Sample Product 65",
+      "category": "Accessories",
+      "price": 4802.35,
+      "sale": 0.2,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 66,
+      "title": "Sample Product 66",
+      "category": "Fashion",
+      "price": 2711.66,
+      "sale": 0.17,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 67,
+      "title": "Sample Product 67",
+      "category": "Accessories",
+      "price": 5870.76,
+      "sale": 0.1,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 68,
+      "title": "Sample Product 68",
+      "category": "Accessories",
+      "price": 4442.71,
+      "sale": 0.13,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 69,
+      "title": "Sample Product 69",
+      "category": "Furnitures",
+      "price": 6751.15,
+      "sale": 0.07,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 70,
+      "title": "Sample Product 70",
+      "category": "Books",
+      "price": 12017.84,
+      "sale": 0.19,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 71,
+      "title": "Sample Product 71",
+      "category": "Furnitures",
+      "price": 9622.78,
+      "sale": 0.22,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 72,
+      "title": "Sample Product 72",
+      "category": "Cars",
+      "price": 5774.7,
+      "sale": 0.46,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 73,
+      "title": "Sample Product 73",
+      "category": "Accessories",
+      "price": 8380.6,
+      "sale": 0.31,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 74,
+      "title": "Sample Product 74",
+      "category": "Electronics",
+      "price": 1262.69,
+      "sale": 0.32,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 75,
+      "title": "Sample Product 75",
+      "category": "Furnitures",
+      "price": 10818.93,
+      "sale": 0.18,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 76,
+      "title": "Sample Product 76",
+      "category": "Books",
+      "price": 6074.79,
+      "sale": 0.12,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 77,
+      "title": "Sample Product 77",
+      "category": "Electronics",
+      "price": 4408.54,
+      "sale": 0.44,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 78,
+      "title": "Sample Product 78",
+      "category": "Furnitures",
+      "price": 2067.35,
+      "sale": 0.47,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 79,
+      "title": "Sample Product 79",
+      "category": "Fashion",
+      "price": 11528.62,
+      "sale": 0.25,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 80,
+      "title": "Sample Product 80",
+      "category": "Cars",
+      "price": 494.16,
+      "sale": 0.06,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 81,
+      "title": "Sample Product 81",
+      "category": "Cars",
+      "price": 5319.74,
+      "sale": 0.22,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 82,
+      "title": "Sample Product 82",
+      "category": "Cars",
+      "price": 13287.78,
+      "sale": 0.07,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 83,
+      "title": "Sample Product 83",
+      "category": "Accessories",
+      "price": 1799.87,
+      "sale": 0.17,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 84,
+      "title": "Sample Product 84",
+      "category": "Furnitures",
+      "price": 11232.35,
+      "sale": 0.22,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 85,
+      "title": "Sample Product 85",
+      "category": "Accessories",
+      "price": 2912.8,
+      "sale": 0.12,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 86,
+      "title": "Sample Product 86",
+      "category": "Books",
+      "price": 3661.57,
+      "sale": 0.16,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 87,
+      "title": "Sample Product 87",
+      "category": "Electronics",
+      "price": 11143.19,
+      "sale": 0.15,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 88,
+      "title": "Sample Product 88",
+      "category": "Electronics",
+      "price": 6345.17,
+      "sale": 0.31,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 89,
+      "title": "Sample Product 89",
+      "category": "Accessories",
+      "price": 7032.37,
+      "sale": 0.04,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 90,
+      "title": "Sample Product 90",
+      "category": "Cars",
+      "price": 5181.63,
+      "sale": 0.13,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 91,
+      "title": "Sample Product 91",
+      "category": "Books",
+      "price": 8056.41,
+      "sale": 0.49,
+      "path": "https://placehold.co/600x400/?books",
+      "description": "A captivating and informative book, perfect for reading, learning, and expanding knowledge."
+    },
+    {
+      "id": 92,
+      "title": "Sample Product 92",
+      "category": "Accessories",
+      "price": 6192.03,
+      "sale": 0.37,
+      "path": "https://placehold.co/600x400/?accessories",
+      "description": "A practical and elegant accessory to complement your personal style."
+    },
+    {
+      "id": 93,
+      "title": "Sample Product 93",
+      "category": "Fashion",
+      "price": 9943.5,
+      "sale": 0.39,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    },
+    {
+      "id": 94,
+      "title": "Sample Product 94",
+      "category": "Cars",
+      "price": 13480.37,
+      "sale": 0.08,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 95,
+      "title": "Sample Product 95",
+      "category": "Furnitures",
+      "price": 8242.81,
+      "sale": 0.27,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 96,
+      "title": "Sample Product 96",
+      "category": "Electronics",
+      "price": 13023.99,
+      "sale": 0.03,
+      "path": "https://placehold.co/600x400/?electronics",
+      "description": "A high-quality electronic device built for convenience, innovation, and modern living."
+    },
+    {
+      "id": 97,
+      "title": "Sample Product 97",
+      "category": "Cars",
+      "price": 7588.38,
+      "sale": 0.25,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 98,
+      "title": "Sample Product 98",
+      "category": "Furnitures",
+      "price": 10800.33,
+      "sale": 0.04,
+      "path": "https://placehold.co/600x400/?furnitures",
+      "description": "Durable and elegant furniture, perfect for enhancing any living or working space."
+    },
+    {
+      "id": 99,
+      "title": "Sample Product 99",
+      "category": "Cars",
+      "price": 10301.65,
+      "sale": 0.2,
+      "path": "https://placehold.co/600x400/?cars",
+      "description": "A reliable and powerful vehicle designed for performance, comfort, and versatility."
+    },
+    {
+      "id": 100,
+      "title": "Sample Product 100",
+      "category": "Fashion",
+      "price": 11028.04,
+      "sale": 0.03,
+      "path": "https://placehold.co/600x400/?fashion",
+      "description": "A stylish and comfortable fashion piece designed to suit any occasion."
+    }
+  ]
+}

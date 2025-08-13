@@ -1,0 +1,1907 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "userName": "ahmedelazaba",
+      "email": "ahmedelazzba@gmail.com",
+      "password": "123456789@Ah",
+      "type": 1
+    },
+    {
+      "id": "2",
+      "userName": "ahmedMeatmed",
+      "email": "ahmedmeatmed@gmail.com",
+      "password": "226657800@Aa",
+      "type": 0
+    },
+    {
+      "id": "3",
+      "userName": "ahmed",
+      "email": "ahmeddealer@gmail.com",
+      "password": "12345678@As",
+      "type": 2
+    },
+    {
+      "id": "4",
+      "userName": "someDealer",
+      "email": "someDeale@email.com",
+      "password": "12354Aa@",
+      "type": 2
+    },
+    {
+      "id": "5",
+      "userName": "someDealer",
+      "email": "someDealer@email.com",
+      "password": "321654654654@Aa",
+      "type": 2
+    },
+    {
+      "id": "6",
+      "userName": "ahmedelazaba",
+      "email": "ahmedelazzbaas@gmail.com",
+      "password": "Ahmed@As2",
+      "type": 0
+    },
+    {
+      "id": "7",
+      "userName": "ahmedelazaba",
+      "email": "asmail@mail.com",
+      "password": "12345678@Aa",
+      "type": 0
+    }
+  ],
+  "categorises": [
+    {
+      "id": "1",
+      "path": "https://images.pexels.com/photos/7621361/pexels-photo-7621361.jpeg",
+      "name": "Electronics"
+    },
+    {
+      "id": "2",
+      "path": "https://images.pexels.com/photos/264726/pexels-photo-264726.jpeg",
+      "name": "Fashion"
+    },
+    {
+      "id": "3",
+      "path": "https://images.pexels.com/photos/21928749/pexels-photo-21928749.jpeg",
+      "name": "Accessories"
+    },
+    {
+      "id": "4",
+      "path": "https://images.pexels.com/photos/13073982/pexels-photo-13073982.jpeg",
+      "name": "Furnitures"
+    },
+    {
+      "id": "5",
+      "path": "https://images.pexels.com/photos/25286593/pexels-photo-25286593.jpeg",
+      "name": "Cars"
+    },
+    {
+      "id": "6",
+      "path": "https://images.pexels.com/photos/22710920/pexels-photo-22710920.jpeg",
+      "name": "Books"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Fashion Product 1",
+      "price": 805.3,
+      "sale": 0.26,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "2",
+      "title": "Books Product 2",
+      "price": 926.04,
+      "sale": 0.24,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "3",
+      "title": "Accessories Product 3",
+      "price": 311.92,
+      "sale": 0.06,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "4",
+      "title": "Accessories Product 4",
+      "price": 385.22,
+      "sale": 0.42,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "5",
+      "title": "Electronics Product 5",
+      "price": 598.15,
+      "sale": 0.07,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "6",
+      "title": "Furnitures Product 6",
+      "price": 820.19,
+      "sale": 0.01,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "7",
+      "title": "Books Product 7",
+      "price": 237.01,
+      "sale": 0.12,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "8",
+      "title": "Electronics Product 8",
+      "price": 577.07,
+      "sale": 0.04,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "9",
+      "title": "Fashion Product 9",
+      "price": 594.79,
+      "sale": 0,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "10",
+      "title": "Furnitures Product 10",
+      "price": 467.17,
+      "sale": 0.18,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "11",
+      "title": "Furnitures Product 11",
+      "price": 318.84,
+      "sale": 0.22,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "12",
+      "title": "Cars Product 12",
+      "price": 849.14,
+      "sale": 0.19,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "13",
+      "title": "Furnitures Product 13",
+      "price": 70.59,
+      "sale": 0.44,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "14",
+      "title": "Books Product 14",
+      "price": 500.93,
+      "sale": 0.25,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "15",
+      "title": "Books Product 15",
+      "price": 222.02,
+      "sale": 0.35,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "16",
+      "title": "Books Product 16",
+      "price": 430.72,
+      "sale": 0.1,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "17",
+      "title": "Cars Product 17",
+      "price": 747.75,
+      "sale": 0.11,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "18",
+      "title": "Fashion Product 18",
+      "price": 859.34,
+      "sale": 0.24,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "19",
+      "title": "Accessories Product 19",
+      "price": 864.35,
+      "sale": 0.31,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "20",
+      "title": "Fashion Product 20",
+      "price": 332.27,
+      "sale": 0.47,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "21",
+      "title": "Books Product 21",
+      "price": 358.08,
+      "sale": 0.3,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "22",
+      "title": "Electronics Product 22",
+      "price": 866.57,
+      "sale": 0.14,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "23",
+      "title": "Cars Product 23",
+      "price": 766.87,
+      "sale": 0.4,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "24",
+      "title": "Accessories Product 24",
+      "price": 731.68,
+      "sale": 0.25,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "25",
+      "title": "Accessories Product 25",
+      "price": 686.32,
+      "sale": 0.25,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "26",
+      "title": "Fashion Product 26",
+      "price": 599.61,
+      "sale": 0.37,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "27",
+      "title": "Cars Product 27",
+      "price": 348.94,
+      "sale": 0.24,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "28",
+      "title": "Cars Product 28",
+      "price": 623.18,
+      "sale": 0.06,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "29",
+      "title": "Furnitures Product 29",
+      "price": 148.69,
+      "sale": 0.3,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "30",
+      "title": "Cars Product 30",
+      "price": 928.35,
+      "sale": 0.43,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "31",
+      "title": "Cars Product 31",
+      "price": 432.94,
+      "sale": 0.32,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "32",
+      "title": "Furnitures Product 32",
+      "price": 230.58,
+      "sale": 0.2,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "33",
+      "title": "Accessories Product 33",
+      "price": 932.15,
+      "sale": 0.02,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "34",
+      "title": "Cars Product 34",
+      "price": 98.84,
+      "sale": 0.16,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "35",
+      "title": "Cars Product 35",
+      "price": 619.18,
+      "sale": 0.49,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "36",
+      "title": "Furnitures Product 36",
+      "price": 712.86,
+      "sale": 0.43,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "37",
+      "title": "Electronics Product 37",
+      "price": 639.15,
+      "sale": 0.11,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "38",
+      "title": "Accessories Product 38",
+      "price": 501.15,
+      "sale": 0.36,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "39",
+      "title": "Fashion Product 39",
+      "price": 132.09,
+      "sale": 0.13,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "40",
+      "title": "Cars Product 40",
+      "price": 373.9,
+      "sale": 0.36,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "41",
+      "title": "Books Product 41",
+      "price": 631.08,
+      "sale": 0.19,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "42",
+      "title": "Electronics Product 42",
+      "price": 940.67,
+      "sale": 0.4,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "43",
+      "title": "Accessories Product 43",
+      "price": 452.57,
+      "sale": 0.49,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "44",
+      "title": "Electronics Product 44",
+      "price": 332.43,
+      "sale": 0.39,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "45",
+      "title": "Electronics Product 45",
+      "price": 403.65,
+      "sale": 0.42,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "46",
+      "title": "Cars Product 46",
+      "price": 808.85,
+      "sale": 0.45,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "47",
+      "title": "Furnitures Product 47",
+      "price": 671.68,
+      "sale": 0.26,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "48",
+      "title": "Electronics Product 48",
+      "price": 135.36,
+      "sale": 0.07,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "49",
+      "title": "Accessories Product 49",
+      "price": 209.4,
+      "sale": 0.3,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "50",
+      "title": "Electronics Product 50",
+      "price": 93.29,
+      "sale": 0.34,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "51",
+      "title": "Cars Product 51",
+      "price": 924.24,
+      "sale": 0.41,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "52",
+      "title": "Fashion Product 52",
+      "price": 942.1,
+      "sale": 0.45,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "53",
+      "title": "Electronics Product 53",
+      "price": 833.6,
+      "sale": 0.14,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "54",
+      "title": "Books Product 54",
+      "price": 748.31,
+      "sale": 0.38,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "55",
+      "title": "Fashion Product 55",
+      "price": 240.34,
+      "sale": 0.23,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "56",
+      "title": "Books Product 56",
+      "price": 31.53,
+      "sale": 0.16,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "57",
+      "title": "Books Product 57",
+      "price": 288.44,
+      "sale": 0.3,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "58",
+      "title": "Furnitures Product 58",
+      "price": 481.12,
+      "sale": 0.33,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "59",
+      "title": "Cars Product 59",
+      "price": 832.31,
+      "sale": 0.21,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "60",
+      "title": "Furnitures Product 60",
+      "price": 669.69,
+      "sale": 0.46,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "61",
+      "title": "Books Product 61",
+      "price": 20.87,
+      "sale": 0.19,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "62",
+      "title": "Cars Product 62",
+      "price": 474.6,
+      "sale": 0.27,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "63",
+      "title": "Books Product 63",
+      "price": 947.08,
+      "sale": 0.21,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "64",
+      "title": "Furnitures Product 64",
+      "price": 242.58,
+      "sale": 0.5,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "65",
+      "title": "Accessories Product 65",
+      "price": 315.85,
+      "sale": 0.38,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "66",
+      "title": "Accessories Product 66",
+      "price": 921.25,
+      "sale": 0.05,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "67",
+      "title": "Electronics Product 67",
+      "price": 291.02,
+      "sale": 0.17,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "68",
+      "title": "Furnitures Product 68",
+      "price": 749.76,
+      "sale": 0.09,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "69",
+      "title": "Fashion Product 69",
+      "price": 513.25,
+      "sale": 0.36,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "70",
+      "title": "Electronics Product 70",
+      "price": 786.54,
+      "sale": 0.3,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "71",
+      "title": "Books Product 71",
+      "price": 73.33,
+      "sale": 0.21,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "72",
+      "title": "Cars Product 72",
+      "price": 374.92,
+      "sale": 0.34,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "73",
+      "title": "Accessories Product 73",
+      "price": 229.42,
+      "sale": 0.42,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "74",
+      "title": "Electronics Product 74",
+      "price": 146.77,
+      "sale": 0.28,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "75",
+      "title": "Electronics Product 75",
+      "price": 574.71,
+      "sale": 0.23,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "76",
+      "title": "Fashion Product 76",
+      "price": 730.55,
+      "sale": 0.38,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "77",
+      "title": "Cars Product 77",
+      "price": 957.89,
+      "sale": 0.09,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "78",
+      "title": "Fashion Product 78",
+      "price": 477.66,
+      "sale": 0.3,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "79",
+      "title": "Books Product 79",
+      "price": 687.95,
+      "sale": 0.03,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "80",
+      "title": "Accessories Product 80",
+      "price": 439.82,
+      "sale": 0.35,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "81",
+      "title": "Fashion Product 81",
+      "price": 223.98,
+      "sale": 0.27,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "82",
+      "title": "Electronics Product 82",
+      "price": 594.48,
+      "sale": 0.39,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "83",
+      "title": "Books Product 83",
+      "price": 782.47,
+      "sale": 0.37,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "84",
+      "title": "Books Product 84",
+      "price": 943.52,
+      "sale": 0.41,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "85",
+      "title": "Fashion Product 85",
+      "price": 708.09,
+      "sale": 0.47,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "86",
+      "title": "Accessories Product 86",
+      "price": 196.19,
+      "sale": 0.5,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "87",
+      "title": "Furnitures Product 87",
+      "price": 364.32,
+      "sale": 0.3,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "88",
+      "title": "Books Product 88",
+      "price": 698.3,
+      "sale": 0.45,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "89",
+      "title": "Fashion Product 89",
+      "price": 302,
+      "sale": 0.36,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "90",
+      "title": "Electronics Product 90",
+      "price": 576.67,
+      "sale": 0.18,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "91",
+      "title": "Electronics Product 91",
+      "price": 278.61,
+      "sale": 0.46,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "92",
+      "title": "Cars Product 92",
+      "price": 643.45,
+      "sale": 0.19,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "93",
+      "title": "Furnitures Product 93",
+      "price": 713.35,
+      "sale": 0.36,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "94",
+      "title": "Accessories Product 94",
+      "price": 203.44,
+      "sale": 0.23,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "95",
+      "title": "Books Product 95",
+      "price": 187.41,
+      "sale": 0.12,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "96",
+      "title": "Books Product 96",
+      "price": 891.27,
+      "sale": 0.42,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "97",
+      "title": "Accessories Product 97",
+      "price": 631.65,
+      "sale": 0.27,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "98",
+      "title": "Fashion Product 98",
+      "price": 123.06,
+      "sale": 0.22,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "99",
+      "title": "Books Product 99",
+      "price": 895.32,
+      "sale": 0.23,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "100",
+      "title": "Accessories Product 100",
+      "price": 531.26,
+      "sale": 0.23,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "101",
+      "title": "Cars Product 101",
+      "price": 125.17,
+      "sale": 0.04,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "102",
+      "title": "Fashion Product 102",
+      "price": 173.03,
+      "sale": 0.34,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "103",
+      "title": "Fashion Product 103",
+      "price": 381.75,
+      "sale": 0.14,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "104",
+      "title": "Electronics Product 104",
+      "price": 780.97,
+      "sale": 0.29,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "105",
+      "title": "Cars Product 105",
+      "price": 852.15,
+      "sale": 0.06,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "106",
+      "title": "Fashion Product 106",
+      "price": 702.09,
+      "sale": 0.39,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "107",
+      "title": "Electronics Product 107",
+      "price": 94.74,
+      "sale": 0.14,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "108",
+      "title": "Electronics Product 108",
+      "price": 232.57,
+      "sale": 0.05,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "109",
+      "title": "Furnitures Product 109",
+      "price": 152.22,
+      "sale": 0,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "110",
+      "title": "Books Product 110",
+      "price": 357.73,
+      "sale": 0.22,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "111",
+      "title": "Electronics Product 111",
+      "price": 50.97,
+      "sale": 0.19,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "112",
+      "title": "Books Product 112",
+      "price": 235.65,
+      "sale": 0.05,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "113",
+      "title": "Electronics Product 113",
+      "price": 365.29,
+      "sale": 0.06,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "114",
+      "title": "Books Product 114",
+      "price": 928.31,
+      "sale": 0.09,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "115",
+      "title": "Books Product 115",
+      "price": 180.29,
+      "sale": 0.24,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "116",
+      "title": "Fashion Product 116",
+      "price": 285.51,
+      "sale": 0.13,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "117",
+      "title": "Cars Product 117",
+      "price": 682.26,
+      "sale": 0.26,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "118",
+      "title": "Books Product 118",
+      "price": 654.44,
+      "sale": 0.49,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "119",
+      "title": "Furnitures Product 119",
+      "price": 586.5,
+      "sale": 0.04,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "120",
+      "title": "Accessories Product 120",
+      "price": 229.87,
+      "sale": 0.09,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "121",
+      "title": "Fashion Product 121",
+      "price": 259.12,
+      "sale": 0.38,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "122",
+      "title": "Furnitures Product 122",
+      "price": 411.58,
+      "sale": 0.17,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "123",
+      "title": "Fashion Product 123",
+      "price": 757.71,
+      "sale": 0.14,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "124",
+      "title": "Books Product 124",
+      "price": 508.85,
+      "sale": 0.35,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "125",
+      "title": "Fashion Product 125",
+      "price": 301.61,
+      "sale": 0.12,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "126",
+      "title": "Cars Product 126",
+      "price": 589.55,
+      "sale": 0.42,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "127",
+      "title": "Cars Product 127",
+      "price": 613.97,
+      "sale": 0.37,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "128",
+      "title": "Accessories Product 128",
+      "price": 248.18,
+      "sale": 0.41,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "129",
+      "title": "Furnitures Product 129",
+      "price": 600.77,
+      "sale": 0.14,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "130",
+      "title": "Electronics Product 130",
+      "price": 297.51,
+      "sale": 0.37,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "131",
+      "title": "Electronics Product 131",
+      "price": 607.73,
+      "sale": 0.2,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "132",
+      "title": "Electronics Product 132",
+      "price": 229.91,
+      "sale": 0.46,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "133",
+      "title": "Cars Product 133",
+      "price": 74.9,
+      "sale": 0.49,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "134",
+      "title": "Electronics Product 134",
+      "price": 69.91,
+      "sale": 0.34,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "135",
+      "title": "Cars Product 135",
+      "price": 527.47,
+      "sale": 0.33,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "136",
+      "title": "Fashion Product 136",
+      "price": 476.83,
+      "sale": 0.29,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "137",
+      "title": "Fashion Product 137",
+      "price": 89.94,
+      "sale": 0.35,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "138",
+      "title": "Furnitures Product 138",
+      "price": 529.77,
+      "sale": 0.1,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "139",
+      "title": "Accessories Product 139",
+      "price": 241.94,
+      "sale": 0.06,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "140",
+      "title": "Fashion Product 140",
+      "price": 252.75,
+      "sale": 0.28,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "141",
+      "title": "Furnitures Product 141",
+      "price": 49.16,
+      "sale": 0.4,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "142",
+      "title": "Books Product 142",
+      "price": 81.14,
+      "sale": 0.18,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "143",
+      "title": "Electronics Product 143",
+      "price": 889.74,
+      "sale": 0.01,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "144",
+      "title": "Fashion Product 144",
+      "price": 966.09,
+      "sale": 0.04,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "145",
+      "title": "Books Product 145",
+      "price": 101.77,
+      "sale": 0.4,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "146",
+      "title": "Cars Product 146",
+      "price": 675.18,
+      "sale": 0.27,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "147",
+      "title": "Books Product 147",
+      "price": 633.73,
+      "sale": 0.01,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "148",
+      "title": "Fashion Product 148",
+      "price": 224.63,
+      "sale": 0.2,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "149",
+      "title": "Fashion Product 149",
+      "price": 308.96,
+      "sale": 0.43,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "150",
+      "title": "Electronics Product 150",
+      "price": 285.74,
+      "sale": 0.4,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "151",
+      "title": "Cars Product 151",
+      "price": 889.39,
+      "sale": 0.13,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "152",
+      "title": "Electronics Product 152",
+      "price": 913.32,
+      "sale": 0.49,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "153",
+      "title": "Books Product 153",
+      "price": 846.28,
+      "sale": 0.23,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "154",
+      "title": "Cars Product 154",
+      "price": 677.91,
+      "sale": 0.34,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "155",
+      "title": "Cars Product 155",
+      "price": 172.53,
+      "sale": 0.49,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "156",
+      "title": "Fashion Product 156",
+      "price": 324.91,
+      "sale": 0.27,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "157",
+      "title": "Cars Product 157",
+      "price": 415.72,
+      "sale": 0.14,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "158",
+      "title": "Electronics Product 158",
+      "price": 924.62,
+      "sale": 0.39,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/1054386/pexels-photo-1054386.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "159",
+      "title": "Furnitures Product 159",
+      "price": 129.48,
+      "sale": 0.2,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "160",
+      "title": "Electronics Product 160",
+      "price": 165.34,
+      "sale": 0.01,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "161",
+      "title": "Accessories Product 161",
+      "price": 365,
+      "sale": 0.33,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "162",
+      "title": "Accessories Product 162",
+      "price": 333.04,
+      "sale": 0.27,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "163",
+      "title": "Cars Product 163",
+      "price": 813.05,
+      "sale": 0.42,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "164",
+      "title": "Cars Product 164",
+      "price": 449.51,
+      "sale": 0.2,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "165",
+      "title": "Books Product 165",
+      "price": 898.03,
+      "sale": 0.06,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "166",
+      "title": "Electronics Product 166",
+      "price": 512.62,
+      "sale": 0.05,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "167",
+      "title": "Cars Product 167",
+      "price": 702.22,
+      "sale": 0.37,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "168",
+      "title": "Electronics Product 168",
+      "price": 700.49,
+      "sale": 0.03,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "169",
+      "title": "Electronics Product 169",
+      "price": 847.37,
+      "sale": 0.02,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "170",
+      "title": "Fashion Product 170",
+      "price": 895.69,
+      "sale": 0.39,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "171",
+      "title": "Fashion Product 171",
+      "price": 65.62,
+      "sale": 0.1,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "172",
+      "title": "Accessories Product 172",
+      "price": 414.55,
+      "sale": 0.13,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "173",
+      "title": "Fashion Product 173",
+      "price": 590.88,
+      "sale": 0.42,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "174",
+      "title": "Books Product 174",
+      "price": 291.61,
+      "sale": 0.43,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "175",
+      "title": "Books Product 175",
+      "price": 613.99,
+      "sale": 0.08,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "176",
+      "title": "Furnitures Product 176",
+      "price": 780.38,
+      "sale": 0.15,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "177",
+      "title": "Fashion Product 177",
+      "price": 45.78,
+      "sale": 0.32,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "178",
+      "title": "Cars Product 178",
+      "price": 145.15,
+      "sale": 0.11,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "179",
+      "title": "Accessories Product 179",
+      "price": 892.12,
+      "sale": 0.23,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "180",
+      "title": "Furnitures Product 180",
+      "price": 347.22,
+      "sale": 0.48,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "181",
+      "title": "Accessories Product 181",
+      "price": 407.7,
+      "sale": 0.01,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "182",
+      "title": "Accessories Product 182",
+      "price": 341.24,
+      "sale": 0.46,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "183",
+      "title": "Books Product 183",
+      "price": 913.79,
+      "sale": 0.37,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg",
+      "dealer": "UrbanShop"
+    },
+    {
+      "id": "184",
+      "title": "Cars Product 184",
+      "price": 954.08,
+      "sale": 0.29,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "185",
+      "title": "Fashion Product 185",
+      "price": 641.77,
+      "sale": 0.46,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "186",
+      "title": "Fashion Product 186",
+      "price": 459.81,
+      "sale": 0.34,
+      "category": "Fashion",
+      "path": "https://images.pexels.com/photos/994517/pexels-photo-994517.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "187",
+      "title": "Accessories Product 187",
+      "price": 885.03,
+      "sale": 0.13,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1449794/pexels-photo-1449794.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "188",
+      "title": "Cars Product 188",
+      "price": 527.52,
+      "sale": 0.18,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "189",
+      "title": "Accessories Product 189",
+      "price": 308.84,
+      "sale": 0.32,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "190",
+      "title": "Furnitures Product 190",
+      "price": 993.31,
+      "sale": 0.25,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "dealer": "LuxGoods"
+    },
+    {
+      "id": "191",
+      "title": "Furnitures Product 191",
+      "price": 541.36,
+      "sale": 0.41,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "192",
+      "title": "Furnitures Product 192",
+      "price": 273.77,
+      "sale": 0.11,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/1866149/pexels-photo-1866149.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "193",
+      "title": "Electronics Product 193",
+      "price": 72.55,
+      "sale": 0.43,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "194",
+      "title": "Cars Product 194",
+      "price": 58.77,
+      "sale": 0.5,
+      "category": "Cars",
+      "path": "https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg",
+      "dealer": "TechMart"
+    },
+    {
+      "id": "195",
+      "title": "Accessories Product 195",
+      "price": 528.44,
+      "sale": 0.32,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261428/pexels-photo-1261428.jpeg",
+      "dealer": "MegaStore"
+    },
+    {
+      "id": "196",
+      "title": "Books Product 196",
+      "price": 838.27,
+      "sale": 0.01,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "197",
+      "title": "Furnitures Product 197",
+      "price": 597.99,
+      "sale": 0.45,
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg",
+      "dealer": "StyleHub"
+    },
+    {
+      "id": "198",
+      "title": "Accessories Product 198",
+      "price": 147.61,
+      "sale": 0.34,
+      "category": "Accessories",
+      "path": "https://images.pexels.com/photos/1261728/pexels-photo-1261728.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "199",
+      "title": "Electronics Product 199",
+      "price": 532.64,
+      "sale": 0.14,
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/3945658/pexels-photo-3945658.jpeg",
+      "dealer": "EcoMart"
+    },
+    {
+      "id": "200",
+      "title": "Books Product 200",
+      "price": 309.68,
+      "sale": 0.38,
+      "category": "Books",
+      "path": "https://images.pexels.com/photos/46274/pexels-photo-46274.jpeg",
+      "dealer": "PrimeOutlet"
+    },
+    {
+      "id": "204",
+      "title": "iti",
+      "price": 321,
+      "sale": 0.22,
+      "description": "someDescription",
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/8534039/pexels-photo-8534039.jpeg",
+      "dealer": "someDealer"
+    },
+    {
+      "id": "205",
+      "title": "iti",
+      "price": 456,
+      "sale": 0.33,
+      "description": "someDescription",
+      "category": "Electronics",
+      "path": "https://images.pexels.com/photos/8534039/pexels-photo-8534039.jpeg",
+      "dealer": "someDealer"
+    }
+  ]
+}
