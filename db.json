@@ -1902,6 +1902,16 @@
       "category": "Electronics",
       "path": "https://images.pexels.com/photos/8534039/pexels-photo-8534039.jpeg",
       "dealer": "someDealer"
+    },
+    {
+      "id": "206",
+      "title": "someProduct",
+      "price": 1550,
+      "sale": 0.11,
+      "description": "someDescription",
+      "category": "Furnitures",
+      "path": "https://images.pexels.com/photos/8534039/pexels-photo-8534039.jpeg",
+      "dealer": "ahmed"
     }
   ]
 }

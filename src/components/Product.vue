@@ -15,7 +15,7 @@
                 <hr>
                 <h3>Price</h3>
                 <span class="fs-1 me-5">{{Math.round(data.product.afterSale)}} $</span>
-                <span class="fs-3"><del><i>{{data.product.price}} $</i></del></span>
+                <!-- <span class="fs-3"><del><i>{{Math.round(data.product.price)}} $</i></del></span> -->
                 <h3 class="mt-5">Quantity</h3>
                 <input type="number" placeholder="Enter quantity" class="rounded d-block" v-model="amount">
                 <button class="btn btn-primary mt-5 w-75 p-2" @click="data.addToCart(data.product,amount)">ADD to Cart</button>
@@ -32,7 +32,6 @@ import { onMounted, ref, watch,} from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import Products from './Products.vue';
 const data = useDataStore();
-
 const route =useRoute();
 const router =useRouter();
 const amount = ref(1);

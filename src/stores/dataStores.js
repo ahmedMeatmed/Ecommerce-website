@@ -122,6 +122,7 @@ export const useDataStore = defineStore('data',()=>{
 
     const logout = ()=>{
         sessionStorage.clear();
+        cart.value=[]
         router.push("/");
 
     }
@@ -156,7 +157,7 @@ export const useDataStore = defineStore('data',()=>{
             console.log(error)
         })
 
-
+        getPagination()
         // console.log(products.value);
     }
 
@@ -253,7 +254,7 @@ export const useDataStore = defineStore('data',()=>{
         })
     }
 
-    const getPagination = (arr) =>{
+    const getPagination = () =>{
         // console.log(arr);
         pagination.value = [];
         let i = 0
@@ -262,8 +263,8 @@ export const useDataStore = defineStore('data',()=>{
         let endOfLoop = i+6
 
         for( i ; i < endOfLoop ;i++){
-            if (arr[i]) {
-                pagination.value.push(arr[i]) 
+            if (products.value[i]) {
+                pagination.value.push(products.value[i]) 
             }else{ 
                 stopSlider.value = 1
                 break; }
@@ -274,7 +275,8 @@ export const useDataStore = defineStore('data',()=>{
 
     const addToCart = (item,amount)=>{
         let prov =0
-        let price = item.price * amount
+        let price = item.afterSale * amount
+        item.amount = amount;
         // console.log("here")
         if (cart.value.length == 0) {
             items.value++

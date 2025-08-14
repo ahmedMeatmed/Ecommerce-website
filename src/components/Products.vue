@@ -90,11 +90,11 @@ watch(()=> route.params.category ,()=>{
     data.getProducts();
 })
 watch(()=>data.slider,()=>{
-    data.getPagination(data.products);
+    data.getPagination();
 })
 onMounted(async()=>{
     await data.getProducts();
-    data.getPagination(data.products);
+    // data.getPagination(data.products);
 })
 
 

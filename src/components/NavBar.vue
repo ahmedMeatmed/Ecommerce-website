@@ -81,9 +81,11 @@
                                     <i class="bi bi-x-circle fs-5 text-end d-block" style="cursor: pointer;"@click="data.deleteFromCart(item.id)"></i>
                                     <span class="d-block">Title : {{ item.title }} 
                                     </span>
-                                    <span class="d-block">Price : {{ item.price }}</span>
+                                     <span class="d-block">Amount : {{ item.amount }} 
+                                    </span>
+                                    <span class="d-block">Price : {{ Math.round(item.price) }}</span>
                                 </span>
-                                <h5 v-if="data.items" class="mt-2 mb-0">Total : {{ Total }} </h5>
+                                <h5 v-if="data.items" class="mt-2 mb-0">Total : {{ Math.round(Total) }} </h5>
                             </li>
                         </ul>
                     </li>
